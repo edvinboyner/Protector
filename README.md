@@ -19,18 +19,18 @@ Stå i projektmappen du fått (den med `build.gradle`):
 
 ```bash
 # Alternativ A: klona och installera
-git clone https://github.com/edvinboyner/claude-pairing-kit ~/kit
+git clone https://github.com/edvinboyner/Protector ~/kit
 bash ~/kit/install.sh .
 
 # Alternativ B: en rad, utan git
-curl -fsSL https://raw.githubusercontent.com/edvinboyner/claude-pairing-kit/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/edvinboyner/Protector/main/install.sh | bash
 
 # Starta sedan Claude Code i projektmappen
 claude
 ```
 
 Om du inte får köra skript: be Claude Code själv
-`Read https://raw.githubusercontent.com/edvinboyner/claude-pairing-kit/main/kit/CLAUDE.md and follow it for this session.`
+`Read https://raw.githubusercontent.com/edvinboyner/Protector/main/kit/CLAUDE.md and follow it for this session.`
 
 Ta bort efteråt: `bash ~/kit/install.sh --uninstall .`
 

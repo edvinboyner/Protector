@@ -6,7 +6,7 @@
 set -euo pipefail
 
 # Set when the repo is published (owner/name on GitHub).
-KIT_REPO="${KIT_REPO:-edvinboyner/claude-pairing-kit}"
+KIT_REPO="${KIT_REPO:-edvinboyner/Protector}"
 KIT_BRANCH="${KIT_BRANCH:-main}"
 
 SKILLS=(kit-orient kit-understand kit-plan kit-tdd kit-explain kit-debug kit-review kit-wrapup spring-boot-4)
