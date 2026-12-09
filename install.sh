@@ -57,4 +57,4 @@ if [[ -d "$TARGET/.git" ]]; then
 fi
 
 echo "Installed into $TARGET/.claude"
-echo "Start (or restart) Claude Code in $TARGET, then try: /orient"
+echo "Start (or restart) Claude Code in $TARGET, then try: /kit-orient"
