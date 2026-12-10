@@ -1,6 +1,6 @@
 ---
 name: kit-plan
-description: Break a confirmed task into small, verifiable steps that fit a 40-50 minute time box. Use after the task is understood and before writing code.
+description: Break a confirmed task into small, verifiable steps. Use after the task is understood and before writing code.
 argument-hint: "[minutes left, optional]"
 ---
 
@@ -8,7 +8,7 @@ Create an implementation plan for the confirmed task. Time left (minutes, option
 
 Rules:
 - Read the relevant existing code first so the plan follows existing patterns.
-- 4-8 numbered steps, each ~5 minutes, each ending in a **verification** (test passes,
+- 4-8 numbered steps, each small, each ending in a **verification** (test passes,
   page renders, endpoint returns X). Mark the minimal "must-have" path vs "nice-to-have".
 - Order for fastest working slice: data/model → repository/service with a test →
   controller + template → validation/edge cases → polish.

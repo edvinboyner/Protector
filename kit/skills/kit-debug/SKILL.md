@@ -24,6 +24,6 @@ Symptom: $ARGUMENTS
    - Validation: `@Valid` + `BindingResult` must be the parameter right after the object.
    - `@WebMvcTest`: missing `@MockitoBean` for a collaborator.
 4. **Hypothesis → one change → rerun.** State the hypothesis in one sentence first.
-5. When fixed, explain the cause in 1-2 lines the developer can repeat.
+5. When fixed, explain the cause in 1-2 lines.
 
 Don't change unrelated code or versions while debugging.

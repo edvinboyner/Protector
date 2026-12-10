@@ -16,8 +16,7 @@ Produce, in the developer's language, short and scannable:
 4. **Edge cases & validation**: empty input, duplicates, not found, invalid numbers/dates,
    very long text, concurrent edits - only the ones relevant here.
 5. **Assumptions** I'm making where the text is ambiguous.
-6. **Questions to ask the interviewers** (max 3, the ones that change the solution).
-   Phrase them so the developer can read them out loud.
+6. **Open questions** (max 3, only the ones that change the solution).
 7. **Where this probably lands in the code** (if the codebase has been explored).
 
 Do not write or change code. End by asking the developer to confirm or correct, then

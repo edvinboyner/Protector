@@ -1,6 +1,6 @@
 ---
 name: kit-orient
-description: Map an unfamiliar Spring Boot codebase fast - build setup, structure, request flow, data model and tests. Use at the start of a coding exercise or when asked "how is this app built?".
+description: Map an unfamiliar Spring Boot codebase fast - build setup, structure, request flow, data model and tests. Use when starting work in a new codebase or when asked "how is this app built?".
 argument-hint: "[feature or area to focus on]"
 ---
 
@@ -25,5 +25,5 @@ Do this read-only (no edits), quickly, and report concisely:
    test style.
 8. **Where the focus area lives**: files most likely to change, if a focus was given.
 
-End with: "Things worth asking the interviewers" (max 3), only if something is unclear.
+End with "Open questions" (max 3), only if something is unclear.
 Answer in the developer's language; keep it to one screen if possible.

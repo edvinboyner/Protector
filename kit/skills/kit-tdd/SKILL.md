@@ -19,7 +19,6 @@ Behaviour to implement: $ARGUMENTS
 3. **Green**: smallest production change that makes it pass. Run the test again.
 4. **Refactor** only if it clearly helps readability; rerun.
 5. Run the related test class(es). Report results.
-6. Give a 2-3 line explanation the developer can say out loud: what the test proves and
-   why this test type was chosen.
+6. In 2-3 lines: what the test proves and why this test type was chosen.
 
 Never weaken an assertion or skip a test to get green.
